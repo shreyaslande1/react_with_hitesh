@@ -1,0 +1,10 @@
+to make a new react app use :- npx create-react-app 01basicreact
+then :- cd 01basicreact
+then :- npm run start
+then :- npm run build
+
+
+other method using vite
+npm create vite@latest
+npm install
+npm run dev
