@@ -1,5 +1,9 @@
 import { useCallback, useState, useEffect, useRef } from 'react'
+
 function App() {
+
+  const [amount, setAount]
+
   const [length, setlength] = useState(8)
   const [numberallowed, setnumberallowed] = useState(false);
   const [charallowed, setcharallowed] = useState(false);
@@ -60,7 +64,7 @@ function App() {
             className='cursor-pointer'
             onChange={(e)=>{setlength(e.target.value)}}
           />
-          <label>length:{length}</label>
+          <label className='text-white'>length:{length}</label>
         </div>
         <div className='flex item-center gap-x-1'>
           <input type="checkbox"
@@ -69,7 +73,7 @@ function App() {
             onChange={()=>{
               setnumberallowed((prev)=>!prev)
             }} />
-            <label htmlFor='charecterinput'>numbers</label>
+            <label htmlFor='charecterinput' className='text-white'>numbers</label>
         </div>
         <div className='flex item-center gap-x-1'>
           <input type="checkbox"
@@ -78,7 +82,7 @@ function App() {
             onChange={()=>{
               setcharallowed((prev)=>!prev)
             }} />
-            <label htmlFor='charecterinput'>charecters</label>
+            <label htmlFor='charecterinput' className='text-white'>charecters</label>
         </div>
       </div>
     </div>
